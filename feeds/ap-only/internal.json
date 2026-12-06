@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.0-internal.1",
-    "notes":  "First release candidate: installers, updates, Scriptbox license keys, first-run welcome.",
-    "pub_date":  "2026-12-06T17:43:25Z",
+    "version":  "0.2.0-internal.2",
+    "notes":  "fixed startup",
+    "pub_date":  "2026-12-06T18:46:46Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T0t4NGxvNnVHT3E1Q2VvcE4xdFUvRjU4a0wvMHNsa3U4TFJISkdLd2VyV1dOcWVUTG5iTjNiRlg4TFVwME5tbUtTcXNobTlnL1VtVGhTYWJ6azVsdGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc4OTg3CWZpbGU6QXNzZXQgUG9ydGFsXzAuMi4wLWludGVybmFsLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wLWludGVybmFsLjEKZCtFSmpVNDlCamRUclBkY3pFVFVJcUdlUEFhVXRLaHcxck0rZHh5WW1VYkhGTkorUUI4TVZ3d2UyQ0N4L2RBdStNKzVMN1UwUFRnaFE0eVoyTThmQ2c9PQo=",
-                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.0-internal.1/AssetPortal-0.2.0-internal.1-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T0ZkN0NYNUMzc1RNamg3VTVMbVZKYlZBZ1VpbUVFVnd5U2FzajYvZFJFSDRicnAyTVBya3gybEVhenR5REhtdTI0RmtwY0RMaVRsdERWUnBTWTBpeFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgyNzg5CWZpbGU6QXNzZXQgUG9ydGFsXzAuMi4wLWludGVybmFsLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wLWludGVybmFsLjIKcm1HcG5WS2RUZXdOSVhmWk9tMGV2SzJPeWVYcXVTWGZPeUlLVW03RHYxaTVIRlFqRzB1clBxTWFSYSt4bXlxWW16NnlMa281TFZ6WUtZcDMrL0dHQlE9PQo=",
+                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.0-internal.2/AssetPortal-0.2.0-internal.2-setup.exe"
                                          }
                   }
 }
