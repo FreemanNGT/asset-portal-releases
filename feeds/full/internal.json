@@ -1,0 +1,11 @@
+{
+    "version":  "0.2.0-internal.1",
+    "notes":  "First release candidate: installers, updates, Scriptbox license keys, first-run welcome.",
+    "pub_date":  "2026-12-06T17:43:25Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T0Jjak1iWTVTSjl6Rm5xT1kvTnV2a2lIcjZvKy84SWdYUFZFdXFudG0vTEVRM0ExTjFQRmJuZEJrbU5qVGdTNEdteWlLS0lCWjFodUw2d0svTFltdGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc4NjU0CWZpbGU6QXNzZXQgUG9ydGFsXzAuMi4wLWludGVybmFsLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wLWludGVybmFsLjEKazFQTTYvMTBKbmJuNTRuaTZPTVpRMFpod3VnZS85SFlIWEd5dDRFNWpyMXJ5elI1WVNHZ05aRXRvOU5XV1NWYkFJL2kwYW42eDN5VW9MYzl1dlJNRFE9PQo=",
+                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.0-internal.1/AssetPortal-with-Scriptbox-0.2.0-internal.1-setup.exe"
+                                         }
+                  }
+}
