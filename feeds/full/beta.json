@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.0-beta.1",
-    "notes":  "First beta update. minor bug fixes",
-    "pub_date":  "2026-12-14T02:34:41Z",
+    "version":  "0.2.2-beta.1",
+    "notes":  "version fix",
+    "pub_date":  "2026-12-14T03:19:53Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T0dBN0xoeXNvSHpLekxBSjVaVFZpOGZGWEF6aGd6WGNXdDhnQXM1U2hYWXFWYTM5N1ZVM1pVUlY0U1d2ZG9tWnB6NkZuVGVjeWJFMXdaaEV0dTJQQndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjE1MzU3CWZpbGU6QXNzZXQgUG9ydGFsXzAuMi4wLWJldGEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAtYmV0YS4xClRqcldwcjQxLzNNbVU0d2k1SGo0dGgxeFVHL3d1bzBiWE1JcjRHVlBsdFRmOUVPZ0c2TzEvTCtiY0ZvYWxpYml3Ym90VTZicFhiWXZvYnNYNzNmRER3PT0K",
-                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.0-beta.1/AssetPortal-with-Scriptbox-0.2.0-beta.1-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T05HMWl4b2xkKzErZWVyWkp4eGpCSlNRb3ByOG55OGJiZVorZCtTUkNQbmFNcnRTNTlzWXpMa1A0Rk50MlNVdUZDUlE2WVRQWmRUbWJwV2lnd3BnN2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjE3OTg1CWZpbGU6QXNzZXQgUG9ydGFsXzAuMi4yLWJldGEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjItYmV0YS4xCkdCSFM0WmpzNWZ2b1dtTkpQQzVDUFAweTVoMVM3RHl0d1IrczNqUWR4N3dKL2hwd1FJQW5MMmlCREswR2hKSkY4T3YyTlpCcVpsTGx3ZFlNYVVIa0F3PT0K",
+                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.2-beta.1/AssetPortal-with-Scriptbox-0.2.2-beta.1-setup.exe"
                                          }
                   }
 }
