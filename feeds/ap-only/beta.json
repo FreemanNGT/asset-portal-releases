@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.0-beta.1",
-    "notes":  "First beta update. minor bug fixes",
-    "pub_date":  "2026-12-14T02:34:41Z",
+    "version":  "0.2.2-beta.1",
+    "notes":  "version fix",
+    "pub_date":  "2026-12-14T03:19:53Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T0lpeXBkclpuY2lCOVJuL3ptNDdmZFZYY2pGRTVObWxBblBwaWd2ZmJJRVA2aDIraFVEd1ptTGQ4T2FNTjU1VTBKblNMSVc1VGNpREp0OHhCRDhlTEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjE1NjYzCWZpbGU6QXNzZXQgUG9ydGFsXzAuMi4wLWJldGEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAtYmV0YS4xCi9CVVpMWGJlMG1PZkROZm1oQW1xVTk0L3hwbWQxbVJpUEpqbC9HVDFJbnRXcHhudllCeWhUbmdvM2RyY0dCdENMbmdPSGdBdU9jOTkwRU96d2tKdENRPT0K",
-                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.0-beta.1/AssetPortal-0.2.0-beta.1-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T0xvSVlDYkNsSGVHYlJZaXI2V2Vlcm5LMmtRdExjZEFObk5obGxrMmVhb0RybjhaaEFxTnRKL1huVXRjd1VqQ3VEcnVpRWZHZ01aVkxVSVc5ZmFIS0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjE4Mzc0CWZpbGU6QXNzZXQgUG9ydGFsXzAuMi4yLWJldGEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjItYmV0YS4xCkVXcHRsV3hqZnhzNjQ4VmJoQW14RFlQTVFFTDJlazJ3TUpDV0s1Q3RIbnp6OVgrZ3hCajhqKzZqNDJGcFdiVVZYdTZJd2R6dUpockRIeklaWEdxZUJ3PT0K",
+                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.2-beta.1/AssetPortal-0.2.2-beta.1-setup.exe"
                                          }
                   }
 }
