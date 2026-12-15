@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.3-beta.1",
-    "notes":  "Settings sync between local AP builds, Variator queue, Motion Trails ui fixes",
-    "pub_date":  "2026-12-14T15:44:24Z",
+    "version":  "0.2.4-beta.1",
+    "notes":  "Settings UI layout fixes",
+    "pub_date":  "2026-12-15T16:09:15Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T0kzNmdLdCt6NWoxb1ZiUkxjUU9hbXZTdUtmdjNuZ2M2dEplQnVjR2hJM1M4djFBdWNXK1YwQi9MbXZCS1ZrM05idlRFdzFUcXBWRmNoa2pyR3RteGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYyNjU3CWZpbGU6QXNzZXQgUG9ydGFsXzAuMi4zLWJldGEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMtYmV0YS4xCnRKa3Q2Y08wS2wzTG10TXVrUHhObzJLRnV0bjJLeTJiSkZDT2JPb2U1RU1HSGIwVng2NHMrVUJNYksyb005K3lGbFNwK3dYdHZWSXFmTW10M0laU0JRPT0K",
-                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.3-beta.1/AssetPortal-with-Scriptbox-0.2.3-beta.1-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T0tZMnc0ekUrUGZ1L2NvZXlLRGlpOVR4WkI3U1B2U2k4MUJHajgyV1NEQkszckxiSmd6dC9DOEkyUTl1ZjZuSE9LNjhTTUJVNVBVM29mWUtqMCtsWHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUwNTkzCWZpbGU6QXNzZXQgUG9ydGFsXzAuMi40LWJldGEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQtYmV0YS4xCllwRUJJUEdXT1ZOVExqdFl2R21EOEN3OWgvZmJDcVVsM211a25GMXpkL01hT0V1bmE4dGQ1U0pvZnZVb1B2L21IL2VaSG1PUS9oRURMTkJPQ3lXY0NRPT0K",
+                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.4-beta.1/AssetPortal-with-Scriptbox-0.2.4-beta.1-setup.exe"
                                          }
                   }
 }
