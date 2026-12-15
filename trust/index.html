@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Asset Portal touches</title>
+<meta name="description" content="Asset Portal organizes the asset files you already have and searches free online libraries. This is everything it reads, writes and sends.">
+<style>
+:root{--bg:#111317;--card:#1d2128;--line:#2a2f3a;--text:#e8eaef;--muted:#8b93a3;--accent:#5b8cff;--ok:#3ecf8e;color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5f8;--card:#fff;--line:#e1e4ea;--text:#1b1f27;--muted:#5d6576;--accent:#3a6df0;--ok:#16a06a;color-scheme:light}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 Inter,"Segoe UI",system-ui,sans-serif}
+::selection{background:color-mix(in srgb,var(--accent) 35%,transparent)}
+main{max-width:1080px;margin:0 auto;padding:40px 24px 64px;display:flex;flex-direction:column;gap:16px}
+h1{margin:0;font-size:30px;letter-spacing:-.01em}
+.lead{margin:0;max-width:70ch;font-size:16px}
+svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.never{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.never li{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 10px;border:1px solid color-mix(in srgb,var(--ok) 35%,var(--line));border-radius:999px;background:color-mix(in srgb,var(--ok) 8%,transparent);font-weight:600;font-size:14px}
+.never svg{width:18px;height:18px;color:var(--ok)}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:14px;align-items:start}
+.col{display:flex;flex-direction:column;gap:14px;min-width:0}
+.block{padding:14px 18px 16px;border:1px solid var(--line);border-radius:10px;background:color-mix(in srgb,var(--card) 60%,transparent);min-width:0}
+h2{display:flex;align-items:center;gap:6px;margin:0 0 10px;font-size:15px;font-weight:600}
+.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.list li{display:grid;grid-template-columns:16px 1fr;gap:10px}
+.list li>svg{margin-top:3px;color:var(--muted)}
+strong.t{display:block;font-size:14px}
+span.d{display:block;font-size:13px;color:var(--muted);line-height:1.4}
+table{width:100%;border-collapse:collapse}
+thead th{padding:0 4px 6px;font-size:12px;font-weight:600;color:var(--muted);text-align:center;vertical-align:bottom;width:66px}
+thead th:first-child{width:auto}
+thead th svg{display:block;margin:0 auto 3px;width:14px;height:14px}
+tbody th{text-align:left;font-weight:400;padding:7px 10px 7px 0}
+tbody tr+tr>*{border-top:1px solid var(--line)}
+td{text-align:center;vertical-align:middle}
+td.yes svg{color:var(--ok);width:14px;height:14px}
+.off{display:inline-block;width:10px;height:2px;border-radius:1px;background:var(--muted);opacity:.6;vertical-align:middle}
+.modes{margin:10px 0 0;padding:0;list-style:none;font-size:13px;color:var(--muted)}
+.modes b{color:var(--text)}
+dl{display:flex;flex-direction:column;gap:8px;margin:0}
+dl>div{display:grid;grid-template-columns:140px 1fr;gap:10px;font-size:14px}
+dt{font-weight:600}dd{margin:0;color:var(--muted);overflow-wrap:anywhere}
+.studio{padding:14px 18px;border:1px dashed var(--line);border-radius:10px}
+.studio p{margin:0 0 6px;font-size:13px}
+code{display:block;margin:0 0 6px;padding:6px 10px;border-radius:6px;background:color-mix(in srgb,var(--text) 6%,transparent);font:13px ui-monospace,"Cascadia Mono",Consolas,monospace;overflow-x:auto;white-space:pre}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:820px){.split>.block{order:-1}}
+</style>
+</head>
+<body>
+<main>
+<h1>What Asset Portal touches</h1>
+<p class="lead">Asset Portal organizes the asset files you already have and searches free online libraries. This is everything it reads, writes and sends.</p>
+<ul class="never" aria-label="Never"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><path d="M4 4l16 16"/></svg>No analytics or tracking</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V8M7 12l5-5 5 5M5 4h14"/><path d="M4 20L20 4" stroke-width="2.2"/></svg>Your files are never uploaded</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/></svg>No administrator rights</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg>Never erases your files</li></ul>
+<div class="split">
+<div class="col">
+<section class="block"><h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/></svg>Stays on this computer</h2><ul class="list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M8 11h3v2.5H8zM13 11h3v2.5h-3z"/></svg><div><strong class=t>Your folders</strong><span class=d>Read where they are. Nothing is moved unless you press Consolidate, and that has Undo.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg><div><strong class=t>Tags, favorites, collections, history</strong><span class=d>Kept in the app&#x27;s own database on this computer.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><path d="M4 4l16 16"/></svg><div><strong class=t>Personal documents</strong><span class=d>PDFs, office files and pictures named like bank, tax or passport files are never indexed.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M16 6l3 3"/></svg><div><strong class=t>Site keys</strong><span class=d>Kept in Windows Credential Manager, not in a file.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 16l2.5-8 2.5 8M9 13.5h3M16 8v8"/></svg><div><strong class=t>AI tools</strong><span class=d>Run on your own graphics card. No picture goes to an AI service.</span></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg><div><strong class=t>Deleting</strong><span class=d>Goes to the Windows Recycle Bin, so you can put it back.</span></div></li></ul></section>
+<section class="block"><h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></svg>Writes only here</h2><dl><div><dt>The program</dt><dd>Your user&#x27;s programs folder. No administrator needed.</dd></div><div><dt>Its data</dt><dd>%LOCALAPPDATA%\AssetPortal: database and thumbnails. You can move it in Settings.</dd></div><div><dt>Downloads</dt><dd>Downloads\AssetPortal</dd></div><div><dt>File Explorer</dt><dd>&quot;Portal here&quot; in the right-click menu, for your user only. Turn it off in Settings.</dd></div><div><dt>Start with Windows</dt><dd>Off until you turn it on.</dd></div><div><dt>3D-app add-ons</dt><dd>Blender, Cinema 4D, Krita and others, only when you press Install.</dd></div></dl></section>
+</div>
+<section class="block"><h2><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>Goes online only when you ask</h2>
+<table><thead><tr><th scope="col"><span class=sr>What</span></th><th scope="col" title="Everything works."><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>Online</th><th scope="col" title="Search and download still work. Nothing of yours leaves."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V8M7 12l5-5 5 5M5 4h14"/><path d="M4 20L20 4" stroke-width="2.2"/></svg>No uploads</th><th scope="col" title="Nothing leaves this computer. Your folders only."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.6 5.6A9 9 0 0 0 18.4 18.4M8.5 3.7A9 9 0 0 1 20.3 15.5M3 12h9M12 3c1 1 1.8 2.6 2.2 4.4"/><path d="M3 3l18 18"/></svg>Offline</th></tr></thead><tbody><tr><th scope=row><strong class=t>Search words</strong><span class=d>To the libraries you search (Poly Haven, ambientCG, Openverse...).</span></th><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class=sr>yes</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class=sr>yes</span></td><td class="no"><span class=off></span><span class=sr>no</span></td></tr><tr><th scope=row><strong class=t>Downloads</strong><span class=d>Straight from the library&#x27;s own site into Downloads\AssetPortal.</span></th><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class=sr>yes</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class=sr>yes</span></td><td class="no"><span class=off></span><span class=sr>no</span></td></tr><tr><th scope=row><strong class=t>Look-alikes of your own picture</strong><span class=d>A small copy goes to SerpApi, only if you added your own SerpApi key.</span></th><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class=sr>yes</span></td><td class="no"><span class=off></span><span class=sr>no</span></td><td class="no"><span class=off></span><span class=sr>no</span></td></tr><tr><th scope=row><strong class=t>Send feedback</strong><span class=d>Only when you press Send. You see the message, screenshot and log first.</span></th><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class=sr>yes</span></td><td class="no"><span class=off></span><span class=sr>no</span></td><td class="no"><span class=off></span><span class=sr>no</span></td></tr><tr><th scope=row><strong class=t>Update check</strong><span class=d>Your version and update channel, at start and every 6 hours.</span></th><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class=sr>yes</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class=sr>yes</span></td><td class="no"><span class=off></span><span class=sr>no</span></td></tr><tr><th scope=row><strong class=t>AI model downloads</strong><span class=d>Only the models you pick in Settings &gt; Modules.</span></th><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class=sr>yes</span></td><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class=sr>yes</span></td><td class="no"><span class=off></span><span class=sr>no</span></td></tr><tr><th scope=row><strong class=t>Graphics card report</strong><span class=d>Off until you turn it on. Card name, memory, driver, worked or not.</span></th><td class="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class=sr>yes</span></td><td class="no"><span class=off></span><span class=sr>no</span></td><td class="no"><span class=off></span><span class=sr>no</span></td></tr></tbody></table>
+<ul class="modes"><li><b>Online</b>: Everything works.</li><li><b>No uploads</b>: Search and download still work. Nothing of yours leaves.</li><li><b>Offline</b>: Nothing leaves this computer. Your folders only.</li></ul>
+</section>
+</div>
+<section class="studio"><h2>For studio IT</h2><p>Lock every install to Offline or No uploads with a file only an administrator can write:</p><code>%PROGRAMDATA%\AssetPortal\studio.json   {&quot;net_mode&quot;: &quot;offline&quot;}</code><p>Or set ASSET_PORTAL_NET_MODE=offline. Users then see the lock and can&#x27;t change it.</p></section>
+</main>
+</body>
+</html>
