@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asset Portal web demo</title>
+<link rel="icon" href="logo.svg">
+<style>
+  :root {
+    --bg: #111317; --panel: #181b21; --line: #2a2f3a; --text: #e8eaef;
+    --muted: #8b93a3; --accent: #5b8cff; --accent-fill: #3d6fe0; --ok: #3ecf8e;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--bg); color: var(--text);
+    font: 14px/1.5 Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+    display: grid; place-items: center; padding: 24px;
+  }
+  main { width: min(560px, 100%); }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .brand img { width: 36px; height: 36px; }
+  .brand span { font-size: 20px; font-weight: 600; }
+  h1 { font-size: 16px; font-weight: 600; margin: 0 0 6px; }
+  .status { color: var(--muted); margin: 0 0 16px; min-height: 21px; }
+  .bar { height: 4px; background: var(--line); border-radius: 2px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--accent); transition: width 1s linear; }
+  .ready .bar i { background: var(--ok); }
+  ul { margin: 28px 0 0; padding: 18px 20px; list-style: none; background: var(--panel);
+       border: 1px solid var(--line); border-radius: 12px; }
+  li { padding: 4px 0 4px 18px; position: relative; color: var(--muted); }
+  li::before { content: ""; position: absolute; left: 0; top: 12px; width: 6px; height: 6px;
+               border-radius: 50%; background: var(--line); }
+  li strong { color: var(--text); font-weight: 500; }
+  .actions { display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+  a.button { display: inline-flex; align-items: center; height: 32px; padding: 0 14px;
+             border-radius: 6px; border: 1px solid var(--line); color: var(--text);
+             text-decoration: none; font-size: 13px; }
+  a.button.primary { background: var(--accent-fill); border-color: var(--accent-fill); }
+  a.button:hover { border-color: var(--accent); }
+  a.button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { .bar i { transition: none; } }
+</style>
+</head>
+<body>
+<main id="page">
+  <div class="brand"><img src="logo.svg" alt=""><span>Asset Portal</span></div>
+  <h1>Starting the web demo</h1>
+  <p class="status" id="status" aria-live="polite">Waking the demo server. This takes up to a minute after a quiet spell.</p>
+  <div class="bar" role="progressbar" aria-label="Starting the demo" aria-valuemin="0" aria-valuemax="100"><i id="fill"></i></div>
+  <ul>
+    <li><strong>Online sources only.</strong> Free libraries such as Poly Haven, ambientCG, NASA and Openverse, searched as they are now.</li>
+    <li><strong>Nothing is kept.</strong> No account and no sign-in. Searches aren't logged or tied to you, and the server forgets everything when it goes to sleep.</li>
+    <li><strong>Downloads come straight from each source</strong>, under that source's own licence.</li>
+    <li><strong>Local folders, favourites and 3D apps</strong> need the installed app.</li>
+  </ul>
+  <div class="actions">
+    <a class="button primary" id="open" href="#">Open the demo now</a>
+    <a class="button" href="https://github.com/FreemanNGT/asset-portal-releases/releases">Get the app</a>
+  </div>
+</main>
+<script>
+  // The demo itself (deploy/web-demo in the Asset Portal repository, on Render's free
+  // tier). It sleeps after 15 minutes with no visitors; this page shows at once and moves
+  // on as soon as the app answers. ?to=<url> tries another address.
+  const DEMO = new URLSearchParams(location.search).get("to") || "https://asset-portal-demo.onrender.com";
+  const status = document.getElementById("status");
+  const fill = document.getElementById("fill");
+  const bar = fill.parentElement;
+  document.getElementById("open").href = DEMO;
+  const started = Date.now();
+  const EXPECT_S = 60;
+  let done = false;
+
+  function progress() {
+    if (done) return;
+    const s = (Date.now() - started) / 1000;
+    // Fills toward 90% over the usual minute, then creeps: never claims done early.
+    const p = s < EXPECT_S ? (s / EXPECT_S) * 90 : 90 + Math.min(8, (s - EXPECT_S) / 30);
+    fill.style.width = p + "%";
+    bar.setAttribute("aria-valuenow", Math.round(p));
+    if (s > 120) status.textContent = "Still starting. The free server is slow today; it keeps trying.";
+  }
+
+  function ready() {
+    if (done) return;
+    done = true;
+    document.getElementById("page").classList.add("ready");
+    fill.style.width = "100%";
+    status.textContent = "Ready. Opening the demo…";
+    location.replace(DEMO);
+  }
+
+  // The app's own logo only loads once the app answers (the host's "starting" page is
+  // not a picture), and a picture needs no permission from another site.
+  function ping() {
+    if (done) return;
+    const img = new Image();
+    img.onload = ready;
+    img.onerror = () => setTimeout(ping, 3000);
+    img.src = DEMO + "/logo.svg?wake=" + Date.now();
+  }
+
+  setInterval(progress, 1000);
+  progress();
+  ping();
+</script>
+</body>
+</html>
