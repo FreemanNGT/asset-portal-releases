@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.4-beta.1",
-    "notes":  "Settings UI layout fixes",
-    "pub_date":  "2026-12-15T16:09:15Z",
+    "version":  "0.2.5-beta.1",
+    "notes":  "Editor UI rewamp, fixes",
+    "pub_date":  "2026-12-16T00:37:03Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T0tZMnc0ekUrUGZ1L2NvZXlLRGlpOVR4WkI3U1B2U2k4MUJHajgyV1NEQkszckxiSmd6dC9DOEkyUTl1ZjZuSE9LNjhTTUJVNVBVM29mWUtqMCtsWHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUwNTkzCWZpbGU6QXNzZXQgUG9ydGFsXzAuMi40LWJldGEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQtYmV0YS4xCllwRUJJUEdXT1ZOVExqdFl2R21EOEN3OWgvZmJDcVVsM211a25GMXpkL01hT0V1bmE4dGQ1U0pvZnZVb1B2L21IL2VaSG1PUS9oRURMTkJPQ3lXY0NRPT0K",
-                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.4-beta.1/AssetPortal-with-Scriptbox-0.2.4-beta.1-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T0JHRk4zaVBZRkp1RzNRYithMEZ0dllDdnhHRldGdGR6T1VPQTg3Z1VWaXNwOXR5OEZ2L01lYzRGOW1IVERTUHg1aU1XVzFCSnZGRzczdDVZQloyZWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzgxMDU4CWZpbGU6QXNzZXQgUG9ydGFsXzAuMi41LWJldGEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUtYmV0YS4xCnQwWVR3Ly9zaFZqb0taZTMrY2VCTDJCSjVVSE5hd2pFVFRtNWJ0SVQ4cXhvYURlcjM5Z2RnNVJRem05M0taTG9HNm5aTjczbm9QVm1oTlVBRzdQS0F3PT0K",
+                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.5-beta.1/AssetPortal-with-Scriptbox-0.2.5-beta.1-setup.exe"
                                          }
                   }
 }
