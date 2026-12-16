@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.4-beta.1",
-    "notes":  "Settings UI layout fixes",
-    "pub_date":  "2026-12-15T16:09:15Z",
+    "version":  "0.2.5-beta.1",
+    "notes":  "Editor UI rewamp, fixes",
+    "pub_date":  "2026-12-16T00:37:03Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T0N6VmF6eVF3dkhsNklhc3g0Ulp3VEppaXBsRGVzSmk1d3JFYTZjTlpsSklhZmlJWExLelc0d1BiRUx6bFgzRU1YVlZUVWo5Qk1XbGFhbGl5M1dOeHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUwOTMyCWZpbGU6QXNzZXQgUG9ydGFsXzAuMi40LWJldGEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQtYmV0YS4xCmIvWVJITmF0SU15cWR0UnF4dmhnU2tjSFJsMFNaVHlEUFpkZlloc0d4cGNpMXBVeitLcTJzMkJSNmV4UUxUMm16Z1dmZGF4bktmRFExUGQ1aFI1RUJBPT0K",
-                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.4-beta.1/AssetPortal-0.2.4-beta.1-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHRUNjBWQ3I5T0JDRjZNUkdlbzF3MmNjZU1lYko4VlVpVjFsSU5jdm5tWWJaK3RWaXdiQTBJb1doek52YWZYd2dhNm1sdmREQTB0cWg1M05VZ0lDbnNNQklQRy9QNUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzgxNDAzCWZpbGU6QXNzZXQgUG9ydGFsXzAuMi41LWJldGEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUtYmV0YS4xCkdHNHlSTU5PL0p0dTNETkJNeWdXRHZHUDkrMEs1djQ0MHk1RVhaZ1RxNGRuRVdqTGhEMjZsbG5JK3pmeEMwWDJWQ1JQaHMwK1ZnajBzMUFYY093NUJ3PT0K",
+                                             "url":  "https://github.com/FreemanNGT/asset-portal-releases/releases/download/v0.2.5-beta.1/AssetPortal-0.2.5-beta.1-setup.exe"
                                          }
                   }
 }
